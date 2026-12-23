@@ -139,12 +139,19 @@ Data & Visualization
 ├── `app_obj_annot_local_canvas.py`          # Streamlit-сценарий для локальной работы
 ├── `app_obj_annot.py`                       # Streamlit-Cloud
 │
-├── `01_streamlit_ydb_EfficientNet.ipynb`    # Разметка + YOLO + EfficientNet
-├── `02_sam_yolo_paketik_cls.ipynb`          # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg
-├── `03_detect_color.ipynb`                  # Полный ML-пайплайн цвета
+├── `01_streamlit_ydb_EfficientNet.ipynb`    # Разметка + YOLO + EfficientNet на русском языке
 ├── `01_streamlit_ydb_EfficientNet.pdf`      # экспорт в PDF
+├── `02_sam_yolo_paketik_cls.ipynb`          # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg на русском языке
 ├── `02_sam_yolo_paketik_cls.pdf`            # экспорт в PDF
+├── `03_detect_color.ipynb`                  # Полный ML-пайплайн цвета на русском языке
 ├── `03_detect_color.pdf`                    # экспорт в PDF
+│
+├── `01_streamlit_ydb_EfficientNet_en.ipynb` # Разметка + YOLO + EfficientNet на английском языке
+├── `01_streamlit_ydb_EfficientNet_en.pdf`   # экспорт в PDF
+├── `02_sam_yolo_paketik_cls_en.ipynb`       # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg на английском языке
+├── `02_sam_yolo_paketik_cls_en.pdf`         # экспорт в PDF
+├── `03_detect_color_en.ipynb`               # Полный ML-пайплайн цвета на английском языке
+├── `03_detect_color_en.pdf`                 # экспорт в PDF
 │
 ├── `requirements.txt`                       # зависимости проекта
 └── `README.md`                              # эта документация
@@ -334,15 +341,22 @@ Stage 5 — Object colour determination
 ├── `app_obj_annot_local_canvas.py`          # Streamlit-app local work
 ├── `app_obj_annot.py`                       # Streamlit-Cloud
 │
-├── `01_streamlit_ydb_EfficientNet.ipynb`    # Labelling + YOLO + EfficientNet
-├── `02_sam_yolo_paketik_cls.ipynb`          # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg
-├── `03_detect_color.ipynb`                  # Full ML colour pipeline
-├── `01_streamlit_ydb_EfficientNet.pdf`      # PDF export
-├── `02_sam_yolo_paketik_cls.pdf`            # PDF export
-├── `03_detect_color.pdf`                    # PDF export
+├── `01_streamlit_ydb_EfficientNet.ipynb`    # Labelling + YOLO + EfficientNet in Russian
+├── `01_streamlit_ydb_EfficientNet.pdf`      # PDF export of the Russian notebook
+├── `02_sam_yolo_paketik_cls.ipynb`          # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg in Russian
+├── `02_sam_yolo_paketik_cls.pdf`            # PDF export of the Russian notebook
+├── `03_detect_color.ipynb`                  # Full ML colour pipeline in Russian
+├── `03_detect_color.pdf`                    # PDF export of the Russian notebook
+│
+├── `01_streamlit_ydb_EfficientNet_en.ipynb` # Labelling + YOLO + EfficientNet in English
+├── `01_streamlit_ydb_EfficientNet_en.pdf`   # PDF export of the English notebook
+├── `02_sam_yolo_paketik_cls_en.ipynb`       # SAM, YOLO-detect, YOLO-CLS, YOLO-Seg in English
+├── `02_sam_yolo_paketik_cls_en.pdf`         # PDF export of the English notebook
+├── `03_detect_color_en.ipynb`               # Full ML colour pipeline in English
+├── `03_detect_color_en.pdf`                 # PDF export of the English notebook
 │
 ├── `requirements.txt`                       # project dependencies
-└── `README.md`                              # this documentation
+└── `README.md`                              # project documentation
 ```
 
 > **Important about running.** The files `app_obj_annot.py` and `app_obj_annot_local_canvas.py` differ only in steps 1 and 2:

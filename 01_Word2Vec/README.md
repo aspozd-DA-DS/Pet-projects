@@ -88,16 +88,26 @@ Pet‑проект по реализации моделей Word2Vec (CBOW и Sk
 `01_Word2Vec/`
 
 ```text
-├──  `word2vec_literature/`            — данные для проекта
-├──  `word2vec_literature_gpu/`        — данные для проекта
-├──  `Colab_Pet-proj_Word2Vec.ipynb`   — основной ноутбук с полным анализом, выполненный в Google Colab  
-├──  `Colab_Pet-proj_Word2Vec.pdf`     — экспорт в PDF  
-├──  `Pet-proj_Word2Vec_Keras.ipynb`   — основной ноутбук с полным анализом, выполненный локально 
-├──  `Pet-proj_Word2Vec_Keras.pdf`     — экспорт в PDF  
-├──  `Pet-proj_Word2Vec_PyTorch.ipynb` — основной ноутбук с полным анализом, выполненный локально 
-├──  `Pet-proj_Word2Vec_PyTorch.pdf`   — экспорт в PDF  
-├──  `requirements.txt`                — зависимости проекта
-└──  `README.md`                       — эта документация
+│
+├──  `word2vec_literature/`               — данные для проекта
+├──  `word2vec_literature_gpu/`           — данные для проекта
+│
+├──  `Colab_Pet-proj_Word2Vec.ipynb`      — основной ноутбук с полным анализом, выполненный в Google Colab, на русском языке  
+├──  `Colab_Pet-proj_Word2Vec.pdf`        — экспорт в PDF на русском языке
+├──  `Pet-proj_Word2Vec_Keras.ipynb`      — основной ноутбук с полным анализом, выполненный локально, на русском языке  
+├──  `Pet-proj_Word2Vec_Keras.pdf`        — экспорт в PDF на русском языке
+├──  `Pet-proj_Word2Vec_PyTorch.ipynb`    — основной ноутбук с полным анализом, выполненный локально, на русском языке 
+├──  `Pet-proj_Word2Vec_PyTorch.pdf`      — экспорт в PDF на русском языке
+│
+├──  `Colab_Pet-proj_Word2Vec_en.ipynb`   — основной ноутбук с полным анализом, выполненный в Google Colab, на английском языке  
+├──  `Colab_Pet-proj_Word2Vec_en.pdf`     — экспорт в PDF на английском языке 
+├──  `Pet-proj_Word2Vec_Keras_en.ipynb`   — основной ноутбук с полным анализом, выполненный локально, на английском языке 
+├──  `Pet-proj_Word2Vec_Keras_en.pdf`     — экспорт в PDF на английском языке    
+├──  `Pet-proj_Word2Vec_PyTorch_en.ipynb` — основной ноутбук с полным анализом, выполненный локально, на английском языке 
+├──  `Pet-proj_Word2Vec_PyTorch_en.pdf`   — экспорт в PDF на английском языке    
+│
+├──  `requirements.txt`                   — зависимости проекта
+└──  `README.md`                          — эта документация
 ```
 ---
 
@@ -208,16 +218,26 @@ The stylistic differences can be used:
 `01_Word2Vec/`
 
 ```text
-├──  `word2vec_literature/`            — project data
-├──  `word2vec_literature_gpu/`        — project data
-├──  `Colab_Pet-proj_Word2Vec.ipynb`   — main notebook with full analysis, run in Google Colab  
-├──  `Colab_Pet-proj_Word2Vec.pdf`     — PDF export  
-├──  `Pet-proj_Word2Vec_Keras.ipynb`   — main notebook with full analysis, run locally 
-├──  `Pet-proj_Word2Vec_Keras.pdf`     — PDF export  
-├──  `Pet-proj_Word2Vec_PyTorch.ipynb` — main notebook with full analysis, run locally 
-├──  `Pet-proj_Word2Vec_PyTorch.pdf`   — PDF export  
-├──  `requirements.txt`                — project dependencies
-└──  `README.md`                       — this documentation
+│
+├──  `word2vec_literature/`               — project data
+├──  `word2vec_literature_gpu/`           — project data
+│
+├──  `Colab_Pet-proj_Word2Vec.ipynb`      — main notebook with full analysis, run in Google Colab in Russian  
+├──  `Colab_Pet-proj_Word2Vec.pdf`        — PDF export of the Russian notebook
+├──  `Pet-proj_Word2Vec_Keras.ipynb`      — main notebook with full analysis, run locally in Russian 
+├──  `Pet-proj_Word2Vec_Keras.pdf`        — PDF export of the Russian notebook
+├──  `Pet-proj_Word2Vec_PyTorch.ipynb`    — main notebook with full analysis, run locally in Russian 
+├──  `Pet-proj_Word2Vec_PyTorch.pdf`      — PDF export of the Russian notebook
+│
+├──  `Colab_Pet-proj_Word2Vec_en.ipynb`   — main notebook with full analysis, run in Google Colab in English  
+├──  `Colab_Pet-proj_Word2Vec_en.pdf`     — PDF export of the English notebook   
+├──  `Pet-proj_Word2Vec_Keras_en.ipynb`   — main notebook with full analysis, run locally in English 
+├──  `Pet-proj_Word2Vec_Keras_en.pdf`     — PDF export of the English notebook    
+├──  `Pet-proj_Word2Vec_PyTorch_en.ipynb` — main notebook with full analysis, run locally in English 
+├──  `Pet-proj_Word2Vec_PyTorch_en.pdf`   — PDF export of the English notebook 
+│   
+├──  `requirements.txt`                   — project dependencies
+└──  `README.md`                          — project documentation
 ```
 ---
 
