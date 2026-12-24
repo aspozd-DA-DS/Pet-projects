@@ -243,10 +243,14 @@ R²_lin и R²_fit — разные величины. Для OLS-прямой о
 ├── test_data_import/            — файлы для локальных тестов загрузки
 │   └── *.csv, *.xlsx
 │
-├── structural_qc_demo.ipynb     — демонстрационный ноутбук (читает data/structural_wells_100_linear.csv)
-├── structural_qc_demo.pdf       — демонстрационный ноутбук в PDF
-├── structural_qc_plan.pdf       — план проекта
-├── structural_qc_streamlit_demo.pdf — демонстрация интерфейса
+├── structural_qc_demo.ipynb            — демонстрационный ноутбук (читает data/structural_wells_100_linear.csv)на русском языке
+├── structural_qc_demo.pdf              — демонстрационный ноутбук в PDF на русском языке
+├── structural_qc_plan.pdf              — план проекта на русском языке
+├── structural_qc_streamlit_demo.pdf    — демонстрация интерфейса на русском языке
+│
+├── structural_qc_demo_en.ipynb         — демонстрационный ноутбук (читает data/structural_wells_100_linear.csv) на английском языке
+├── structural_qc_demo_en.pdf           — демонстрационный ноутбук в PDF на английском языке
+├── structural_qc_plan_en.pdf           — план проекта на английском языке
 │
 ├── requirements.txt             — зависимости
 └── README.md                    — documentation (RU / EN)
@@ -592,10 +596,14 @@ If σ or MAD is zero, the corresponding rule flags no points. The IQR bounds in 
 ├── test_data_import/            — files for local import tests
 │   └── *.csv, *.xlsx
 │
-├── structural_qc_demo.ipynb     — demo notebook (reads data/structural_wells_100_linear.csv)
-├── structural_qc_demo.pdf       — demo notebook as PDF
-├── structural_qc_plan.pdf       — project plan
-├── structural_qc_streamlit_demo.pdf — interface walkthrough
+├── structural_qc_demo.ipynb              — demo notebook (reads data/structural_wells_100_linear.csv)in Russian
+├── structural_qc_demo.pdf                — demo notebook as PDF in Russian
+├── structural_qc_plan.pdf                — project plan in Russian
+├── structural_qc_streamlit_demo.pdf      — interface walkthrough in Russian
+│
+├── structural_qc_demo_en.ipynb           — demo notebook (reads data/structural_wells_100_linear.csv)in English
+├── structural_qc_demo_en.pdf             — demo notebook as PDF in English
+├── structural_qc_plan_en.pdf             — project plan in English
 │
 ├── requirements.txt             — dependencies
 └── README.md                    — documentation (RU / EN)

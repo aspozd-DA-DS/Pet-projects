@@ -275,10 +275,14 @@ R²_lin и R²_fit — разные величины. Для линейной OL
 ├── test_data_import/            — файлы для локальных тестов загрузки
 │   └── *.csv, *.xlsx
 │
-├── attribute_qc_demo.ipynb      — демонстрационный ноутбук (читает data/attribute_wells_demo.csv)
-├── attribute_qc_demo.pdf        — демонстрационный ноутбук в PDF
-├── attribute_qc_plan.pdf        — план проекта
-├── attribute_qc_streamlit_demo.pdf — демонстрация интерфейса
+├── attribute_qc_demo.ipynb         — демонстрационный ноутбук (читает data/attribute_wells_demo.csv)на русском языке
+├── attribute_qc_demo.pdf           — демонстрационный ноутбук в PDF на русском языке
+├── attribute_qc_plan.pdf           — план проекта на русском языке
+├── attribute_qc_streamlit_demo.pdf — демонстрация интерфейса на русском языке
+│
+├── attribute_qc_demo_en.ipynb      — демонстрационный ноутбук (читает data/attribute_wells_demo.csv) на английском языке
+├── attribute_qc_demo_en.pdf        — демонстрационный ноутбук в PDF на английском языке
+├── attribute_qc_plan_en.pdf        — план проекта на английском языке
 │
 ├── requirements.txt             — зависимости
 └── README.md                    — documentation (RU / EN)
@@ -651,10 +655,14 @@ Outliers are detected in Step 2 on the CV residuals (Actual − Predicted) by fo
 ├── test_data_import/            — files for local import tests
 │   └── *.csv, *.xlsx
 │
-├── attribute_qc_demo.ipynb      — demo notebook (reads data/attribute_wells_demo.csv)
-├── attribute_qc_demo.pdf        — demo notebook as PDF
-├── attribute_qc_plan.pdf        — project plan
-├── attribute_qc_streamlit_demo.pdf — interface walkthrough
+├── attribute_qc_demo.ipynb         — demo notebook (reads data/attribute_wells_demo.csv)in Russian
+├── attribute_qc_demo.pdf           — demo notebook as PDF in Russian
+├── attribute_qc_plan.pdf           — project plan in Russian
+├── attribute_qc_streamlit_demo.pdf — interface walkthrough in Russian
+│
+├── attribute_qc_demo_en.ipynb      — demo notebook (reads data/attribute_wells_demo.csv) in English
+├── attribute_qc_demo_en.pdf        — demo notebook as PDF in English
+├── attribute_qc_plan_en.pdf        — project plan in English
 │
 ├── requirements.txt             — dependencies
 └── README.md                    — documentation (RU / EN)
