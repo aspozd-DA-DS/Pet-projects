@@ -270,15 +270,22 @@ project/
 │   ├── normalization.py                                                    — нормализация данных
 │   └── structuring.py                                                      — структурирование документа
 │
-├── plan_prj_ETL-serv.pdf                                                   — план проекта
+├── plan_prj_ETL-serv.pdf                                                   — план проекта на русском языке
+├── plan_prj_ETL-serv_en.pdf                                                — план проекта на английском языке
 │
-├── 01_research_and_pipeline.ipynb                                          — Шаги 1–7 + 10: исследования, EDA, модели
-├── 02_ETL.ipynb                                                            — Шаг 8: ETL-пайплайн
-├── 03_DEMO_API.ipynb                                                       — Шаг 9: API
+├── 01_research_and_pipeline.ipynb                                          — Шаги 1–7 + 10: исследования, EDA, модели на русском языке
+├── 01_research_and_pipeline.pdf                                            — экспорт ноутбука на русском языке
+├── 02_ETL.ipynb                                                            — Шаг 8: ETL-пайплайн на русском языке
+├── 02_ETL.pdf                                                              — экспорт ноутбука на русском языке
+├── 03_DEMO_API.ipynb                                                       — Шаг 9: API на русском языке
+├── 03_DEMO_API.pdf                                                         — экспорт ноутбука на русском языке
 │
-├── 01_research_and_pipeline.pdf                                            — экспорт ноутбука
-├── 02_ETL.pdf                                                              — экспорт ноутбука
-├── 03_DEMO_API.pdf                                                         — экспорт ноутбука
+├── 01_research_and_pipeline_en.ipynb                                       — Шаги 1–7 + 10: исследования, EDA, модели на русском языке на английском языке
+├── 01_research_and_pipeline_en.pdf                                         — экспорт ноутбука на русском языке на английском языке
+├── 02_ETL_en.ipynb                                                         — Шаг 8: ETL-пайплайн на русском языке на английском языке
+├── 02_ETL_en.pdf                                                           — экспорт ноутбука на русском языке на английском языке
+├── 03_DEMO_API_en.ipynb                                                    — Шаг 9: API на русском языке на английском языке
+├── 03_DEMO_API_en.pdf                                                      — экспорт ноутбука на русском языке на английском языке
 │
 ├── api.py                                                                  — FastAPI сервер
 ├── requirements.txt                                                        — зависимости проекта
@@ -591,15 +598,22 @@ project/
 │   ├── normalization.py                                                    — data normalization
 │   └── structuring.py                                                      — document structuring
 │
-├── plan_prj_ETL-serv.pdf                                                   — project plan
+├── plan_prj_ETL-serv.pdf                                                   — project plan in Russian
+├── plan_prj_ETL-serv_en.pdf                                                — project plan in English
 │
-├── 01_research_and_pipeline.ipynb                                          — Steps 1–7 + 10: research, EDA, models
-├── 02_ETL.ipynb                                                            — Step 8: ETL pipeline
-├── 03_DEMO_API.ipynb                                                       — Step 9: API
+├── 01_research_and_pipeline.ipynb                                          — Steps 1–7 + 10: research, EDA, models in Russian
+├── 01_research_and_pipeline.pdf                                            — PDF export of the Russian notebook
+├── 02_ETL.ipynb                                                            — Step 8: ETL pipeline in Russian
+├── 02_ETL.pdf                                                              — PDF export of the Russian notebook
+├── 03_DEMO_API.ipynb                                                       — Step 9: API in Russian
+├── 03_DEMO_API.pdf                                                         — PDF export of the Russian notebook
 │
-├── 01_research_and_pipeline.pdf                                            — notebook export
-├── 02_ETL.pdf                                                              — notebook export
-├── 03_DEMO_API.pdf                                                         — notebook export
+├── 01_research_and_pipeline_en.ipynb                                       — Steps 1–7 + 10: research, EDA, models in English
+├── 01_research_and_pipeline_en.pdf                                         — PDF export of the English notebook
+├── 02_ETL_en.ipynb                                                         — Step 8: ETL pipeline in English
+├── 02_ETL_en.pdf                                                           — PDF export of the English notebook
+├── 03_DEMO_API_en.ipynb                                                    — Step 9: API in English
+├── 03_DEMO_API_en.pdf                                                      — PDF export of the English notebook
 │
 ├── api.py                                                                  — FastAPI server
 ├── requirements.txt                                                        — project dependencies
